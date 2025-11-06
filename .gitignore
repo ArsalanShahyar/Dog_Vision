@@ -1,0 +1,23 @@
+# Ignore datasets
+data/
+datasets/
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+# Model checkpoints
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Images
+*.jpg
+*.jpeg
+*.png
+
+# System / temp files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
